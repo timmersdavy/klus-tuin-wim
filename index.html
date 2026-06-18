@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Klus &amp; Tuin Wim — Klusjesman &amp; tuinonderhoud in Tessenderlo-Ham</title>
+  <meta name="description" content="Klus & Tuin Wim — uw zelfstandige klusjes- en tuindienst in bijberoep voor Tessenderlo-Ham en omstreken. Tuinonderhoud, kleine herstellingen, schilderwerk en montage. Gratis offerte." />
+  <meta name="theme-color" content="#FAF7F2" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Klus & Tuin Wim — Klusjesman & tuinonderhoud in Tessenderlo-Ham" />
+  <meta property="og:description" content="Tuinonderhoud, kleine herstellingen, schilderwerk en montage. Lokaal, flexibel en met vakwerk. Vraag uw gratis offerte." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="nl_BE" />
+  <meta property="og:url" content="https://klus-tuin-wim.netlify.app/" />
+  <link rel="canonical" href="https://klus-tuin-wim.netlify.app/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Klus & Tuin Wim — Klusjesman & tuinonderhoud in Tessenderlo-Ham" />
+  <meta name="twitter:description" content="Tuinonderhoud, kleine herstellingen, schilderwerk en montage. Lokaal, flexibel en met vakwerk." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='86'%3E🔧%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper:  '#FAF7F2',
+            cream:  '#F3EDE3',
+            ink:    '#2A2520',
+            muted:  '#6B6358',
+            clay:   '#C96442',
+            'clay-dark': '#A94E30',
+            leaf:   '#5E7355',
+            'leaf-dark': '#465A3F',
+          },
+          fontFamily: {
+            display: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 1px 2px rgba(42,37,32,.04), 0 8px 24px rgba(42,37,32,.06)',
+            lift: '0 2px 4px rgba(42,37,32,.05), 0 18px 40px rgba(42,37,32,.10)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { -webkit-font-smoothing: antialiased; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+    .hero-glow {
+      background:
+        radial-gradient(60% 60% at 80% 0%, rgba(201,100,66,.10), transparent 60%),
+        radial-gradient(50% 50% at 0% 30%, rgba(94,115,85,.10), transparent 60%);
+    }
+  </style>
+</head>
+
+<body class="bg-paper text-ink font-sans antialiased selection:bg-clay/20">
+
+  <!-- ===================== HEADER ===================== -->
+  <header id="top" class="sticky top-0 z-50 border-b border-ink/5 bg-paper/80 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5">
+      <a href="#top" class="flex items-center gap-2.5">
+        <span class="grid h-9 w-9 place-items-center rounded-xl bg-clay text-paper shadow-soft">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+        </span>
+        <span class="font-display text-lg font-600 tracking-tight">Klus&nbsp;&amp;&nbsp;Tuin&nbsp;Wim</span>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm font-500 text-muted md:flex">
+        <a href="#over" class="transition-colors hover:text-ink">Over</a>
+        <a href="#diensten" class="transition-colors hover:text-ink">Diensten</a>
+        <a href="#werkwijze" class="transition-colors hover:text-ink">Werkwijze</a>
+        <a href="#reviews" class="transition-colors hover:text-ink">Reviews</a>
+        <a href="#contact" class="transition-colors hover:text-ink">Contact</a>
+      </nav>
+
+      <div class="hidden md:block">
+        <a href="#contact" class="inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2 text-sm font-600 text-paper shadow-soft transition-transform hover:-translate-y-0.5">
+          Gratis offerte
+        </a>
+      </div>
+
+      <button id="menuBtn" aria-label="Menu openen" aria-expanded="false" class="grid h-10 w-10 place-items-center rounded-lg text-ink md:hidden">
+        <svg id="menuIcon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+
+    <!-- mobile menu -->
+    <div id="mobileMenu" class="hidden border-t border-ink/5 bg-paper md:hidden">
+      <nav class="mx-auto flex max-w-6xl flex-col px-5 py-3 text-sm font-500">
+        <a href="#over" class="rounded-lg px-2 py-2.5 hover:bg-cream">Over</a>
+        <a href="#diensten" class="rounded-lg px-2 py-2.5 hover:bg-cream">Diensten</a>
+        <a href="#werkwijze" class="rounded-lg px-2 py-2.5 hover:bg-cream">Werkwijze</a>
+        <a href="#reviews" class="rounded-lg px-2 py-2.5 hover:bg-cream">Reviews</a>
+        <a href="#contact" class="rounded-lg px-2 py-2.5 hover:bg-cream">Contact</a>
+        <a href="#contact" class="mt-2 rounded-full bg-ink px-4 py-2.5 text-center font-600 text-paper">Gratis offerte</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero-glow relative overflow-hidden">
+      <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 md:grid-cols-2 md:py-24">
+        <div>
+          <span class="inline-flex items-center gap-2 rounded-full border border-ink/10 bg-paper px-3 py-1 text-xs font-600 text-muted shadow-soft">
+            <span class="h-1.5 w-1.5 rounded-full bg-leaf"></span>
+            Zelfstandige in bijberoep · Tessenderlo-Ham e.o.
+          </span>
+
+          <h1 class="mt-5 font-display text-4xl font-600 leading-[1.05] tracking-tight sm:text-5xl md:text-[3.4rem]">
+            Een eerlijke klusjesman <span class="text-clay">voor in en rond het huis.</span>
+          </h1>
+
+          <p class="mt-5 max-w-md text-lg leading-relaxed text-muted">
+            Tuinonderhoud, kleine herstellingen, schilderwerk en montage — netjes uitgevoerd,
+            op een afgesproken moment, aan een eerlijke prijs. Ook 's avonds en in het weekend.
+          </p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a href="#contact" class="inline-flex items-center gap-2 rounded-full bg-clay px-6 py-3 font-600 text-paper shadow-lift transition-transform hover:-translate-y-0.5">
+              Vraag een gratis offerte
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#diensten" class="inline-flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-6 py-3 font-600 text-ink transition-colors hover:bg-cream">
+              Bekijk diensten
+            </a>
+          </div>
+
+          <div class="mt-8 flex items-center gap-3 text-sm text-muted">
+            <div class="flex text-clay">
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>
+            </div>
+            <span><strong class="text-ink">5,0</strong> — geliefd bij buren in de buurt</span>
+          </div>
+        </div>
+
+        <!-- hero card -->
+        <div class="relative">
+          <div class="rounded-3xl border border-ink/10 bg-paper p-2 shadow-lift">
+            <div class="rounded-[1.25rem] bg-gradient-to-br from-cream to-paper p-7">
+              <div class="flex items-center justify-between">
+                <span class="font-display text-sm font-600 text-muted">Vandaag beschikbaar</span>
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-leaf/10 px-2.5 py-1 text-xs font-600 text-leaf-dark">
+                  <span class="h-1.5 w-1.5 rounded-full bg-leaf"></span> Online
+                </span>
+              </div>
+
+              <div class="mt-6 space-y-3">
+                <div class="flex items-center gap-3 rounded-2xl bg-paper p-3 shadow-soft">
+                  <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-leaf/10 text-leaf-dark">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-3 8-7 8-12a8 8 0 1 0-16 0c0 5 4 9 8 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                  </span>
+                  <div>
+                    <p class="text-sm font-600">Haag scheren — Tessenderlo</p>
+                    <p class="text-xs text-muted">Afgewerkt &amp; opgeruimd · 2u</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3 rounded-2xl bg-paper p-3 shadow-soft">
+                  <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-clay/10 text-clay">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><rect x="9" y="13" width="6" height="8"/></svg>
+                  </span>
+                  <div>
+                    <p class="text-sm font-600">Kast monteren — Ham</p>
+                    <p class="text-xs text-muted">Waterpas opgehangen · 1u</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3 rounded-2xl bg-paper p-3 shadow-soft">
+                  <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-ink/5 text-ink">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+                  </span>
+                  <div>
+                    <p class="text-sm font-600">Terras drukreinigen</p>
+                    <p class="text-xs text-muted">Weer als nieuw · halve dag</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute -bottom-5 -left-5 hidden rounded-2xl border border-ink/10 bg-paper px-4 py-3 shadow-lift sm:block">
+            <p class="text-xs text-muted">Gemiddelde reactietijd</p>
+            <p class="font-display text-xl font-700 text-clay">&lt; 24 uur</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== USP STRIP ===================== -->
+    <section class="border-y border-ink/5 bg-cream/60">
+      <div class="mx-auto grid max-w-6xl grid-cols-2 gap-px px-5 md:grid-cols-4">
+        <div class="px-3 py-7 text-center md:text-left">
+          <p class="font-display text-2xl font-700 text-ink">Lokaal</p>
+          <p class="mt-1 text-sm text-muted">Uit Tessenderlo-Ham, kort op de bal.</p>
+        </div>
+        <div class="px-3 py-7 text-center md:text-left">
+          <p class="font-display text-2xl font-700 text-ink">Gratis offerte</p>
+          <p class="mt-1 text-sm text-muted">Duidelijke prijs, geen verrassingen.</p>
+        </div>
+        <div class="px-3 py-7 text-center md:text-left">
+          <p class="font-display text-2xl font-700 text-ink">Vakwerk</p>
+          <p class="mt-1 text-sm text-muted">Netjes afgewerkt en opgeruimd.</p>
+        </div>
+        <div class="px-3 py-7 text-center md:text-left">
+          <p class="font-display text-2xl font-700 text-ink">Flexibel</p>
+          <p class="mt-1 text-sm text-muted">Ook 's avonds en in het weekend.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== OVER ===================== -->
+    <section id="over" class="scroll-mt-20">
+      <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 md:grid-cols-2 md:py-28">
+        <div class="reveal order-2 md:order-1">
+          <div class="relative aspect-[4/5] overflow-hidden rounded-3xl border border-ink/10 bg-gradient-to-br from-leaf/15 via-cream to-clay/10 shadow-lift">
+            <div class="absolute inset-0 grid place-items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-28 w-28 text-ink/15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <div class="absolute bottom-4 left-4 right-4 rounded-2xl bg-paper/90 p-4 backdrop-blur">
+              <p class="font-display text-lg font-600">Wim Vaes</p>
+              <p class="text-sm text-muted">Klusjesman &amp; tuinonderhoud · sinds 2019</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal order-1 md:order-2">
+          <span class="text-sm font-600 uppercase tracking-wider text-clay">Over Wim</span>
+          <h2 class="mt-3 font-display text-3xl font-600 leading-tight tracking-tight md:text-4xl">
+            De man die u belt als er weer iets te doen is.
+          </h2>
+          <p class="mt-5 leading-relaxed text-muted">
+            Ik ben Wim, geboren en getogen in Tessenderlo. Overdag werk ik in loondienst, maar
+            in mijn vrije uren help ik graag mensen uit de buurt met de klusjes die blijven liggen.
+            Niet de grote werven — wél net dat haagje dat moet, die kast die scheef hangt, of dat
+            terras dat groen is uitgeslagen.
+          </p>
+          <p class="mt-4 leading-relaxed text-muted">
+            Als zelfstandige in bijberoep werk ik met een correcte factuur, een eerlijke prijs en
+            de afspraak die ik maak. Wat ik beloof, doe ik — en ik laat alles netjes achter.
+          </p>
+
+          <ul class="mt-7 grid gap-3 sm:grid-cols-2">
+            <li class="flex items-start gap-2.5 text-sm">
+              <svg class="mt-0.5 h-5 w-5 shrink-0 text-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+              In orde als zelfstandige (BTW &amp; verzekerd)
+            </li>
+            <li class="flex items-start gap-2.5 text-sm">
+              <svg class="mt-0.5 h-5 w-5 shrink-0 text-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+              Vaste prijs vooraf afgesproken
+            </li>
+            <li class="flex items-start gap-2.5 text-sm">
+              <svg class="mt-0.5 h-5 w-5 shrink-0 text-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+              Eigen materiaal &amp; gereedschap
+            </li>
+            <li class="flex items-start gap-2.5 text-sm">
+              <svg class="mt-0.5 h-5 w-5 shrink-0 text-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+              Stipt en proper achtergelaten
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DIENSTEN ===================== -->
+    <section id="diensten" class="scroll-mt-20 bg-cream/60">
+      <div class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+        <div class="reveal max-w-2xl">
+          <span class="text-sm font-600 uppercase tracking-wider text-clay">Onze diensten</span>
+          <h2 class="mt-3 font-display text-3xl font-600 leading-tight tracking-tight md:text-4xl">
+            Veel kleine klussen, één vaste klusjesman.
+          </h2>
+          <p class="mt-4 leading-relaxed text-muted">
+            Van tuin tot binnenshuis. Staat uw klus er niet bij? Vraag het gerust —
+            de kans is groot dat ik kan helpen.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="reveal group rounded-2xl border border-ink/10 bg-paper p-6 shadow-soft transition-all hover:-translate-y-1 hover:shadow-lift">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-leaf/10 text-leaf-dark transition-colors group-hover:bg-leaf group-hover:text-paper">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12M12 12c0-3 2-6 6-6 0 3-2 6-6 6zM12 12c0-3-2-6-6-6 0 3 2 6 6 6z"/></svg>
+            </span>
+            <h3 class="mt-5 font-display text-xl font-600">Tuinonderhoud</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Gras maaien, kanten afsteken, onkruid wieden en perken weer netjes maken.</p>
+          </article>
+
+          <article class="reveal group rounded-2xl border border-ink/10 bg-paper p-6 shadow-soft transition-all hover:-translate-y-1 hover:shadow-lift">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-leaf/10 text-leaf-dark transition-colors group-hover:bg-leaf group-hover:text-paper">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4.5L19 9M9.5 19.5L5 15M3 21l6-6M21 3l-6 6"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/></svg>
+            </span>
+            <h3 class="mt-5 font-display text-xl font-600">Hagen &amp; snoeien</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Hagen scheren, struiken en kleine bomen snoeien — strak in vorm, afval mee.</p>
+          </article>
+
+          <article class="reveal group rounded-2xl border border-ink/10 bg-paper p-6 shadow-soft transition-all hover:-translate-y-1 hover:shadow-lift">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-clay/10 text-clay transition-colors group-hover:bg-clay group-hover:text-paper">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </span>
+            <h3 class="mt-5 font-display text-xl font-600">Kleine herstellingen</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Een deur die klemt, een kraan die lekt, een plint die los zit — opgelost.</p>
+          </article>
+
+          <article class="reveal group rounded-2xl border border-ink/10 bg-paper p-6 shadow-soft transition-all hover:-translate-y-1 hover:shadow-lift">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-clay/10 text-clay transition-colors group-hover:bg-clay group-hover:text-paper">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 3l3 3-9 9-4 1 1-4 9-9z"/><path d="M3 21h8"/></svg>
+            </span>
+            <h3 class="mt-5 font-display text-xl font-600">Schilderwerk</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Een muur, plafond of deur een frisse laag geven — strak afgeplakt en proper.</p>
+          </article>
+
+          <article class="reveal group rounded-2xl border border-ink/10 bg-paper p-6 shadow-soft transition-all hover:-translate-y-1 hover:shadow-lift">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-ink/5 text-ink transition-colors group-hover:bg-ink group-hover:text-paper">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </span>
+            <h3 class="mt-5 font-display text-xl font-600">Montage &amp; meubels</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Kasten in elkaar zetten, tv ophangen, rekken en gordijnrails — waterpas.</p>
+          </article>
+
+          <article class="reveal group rounded-2xl border border-ink/10 bg-paper p-6 shadow-soft transition-all hover:-translate-y-1 hover:shadow-lift">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-ink/5 text-ink transition-colors group-hover:bg-ink group-hover:text-paper">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l8-8 4 4-8 8H3v-4z"/><path d="M14 7l4 4M16 2l6 6-3 3"/></svg>
+            </span>
+            <h3 class="mt-5 font-display text-xl font-600">Drukreinigen &amp; opruim</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Terras, oprit of gevel drukreinigen en kleine opruim- of afvoerklussen.</p>
+          </article>
+        </div>
+
+        <div class="reveal mt-10">
+          <a href="#contact" class="inline-flex items-center gap-2 rounded-full bg-clay px-6 py-3 font-600 text-paper shadow-lift transition-transform hover:-translate-y-0.5">
+            Bespreek uw klus
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WERKWIJZE ===================== -->
+    <section id="werkwijze" class="scroll-mt-20">
+      <div class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+        <div class="reveal mx-auto max-w-2xl text-center">
+          <span class="text-sm font-600 uppercase tracking-wider text-clay">Zo werkt het</span>
+          <h2 class="mt-3 font-display text-3xl font-600 leading-tight tracking-tight md:text-4xl">
+            In drie stappen geregeld.
+          </h2>
+        </div>
+
+        <div class="mt-14 grid gap-8 md:grid-cols-3">
+          <div class="reveal relative">
+            <span class="font-display text-5xl font-700 text-clay/25">01</span>
+            <h3 class="mt-2 font-display text-xl font-600">U vraagt het aan</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Stuur uw klus door via het formulier of bel even. Hoe meer detail, hoe beter ik kan inschatten.</p>
+          </div>
+          <div class="reveal relative">
+            <span class="font-display text-5xl font-700 text-clay/25">02</span>
+            <h3 class="mt-2 font-display text-xl font-600">Offerte &amp; afspraak</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">U krijgt een duidelijke prijs en we leggen samen een datum vast die voor u past.</p>
+          </div>
+          <div class="reveal relative">
+            <span class="font-display text-5xl font-700 text-clay/25">03</span>
+            <h3 class="mt-2 font-display text-xl font-600">Klus geklaard</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">Ik kom op het afgesproken moment, doe het werk netjes af en ruim alles weer op.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== REVIEWS ===================== -->
+    <section id="reviews" class="scroll-mt-20 bg-ink text-paper">
+      <div class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+        <div class="reveal max-w-2xl">
+          <span class="text-sm font-600 uppercase tracking-wider text-clay">Wat buren zeggen</span>
+          <h2 class="mt-3 font-display text-3xl font-600 leading-tight tracking-tight text-paper md:text-4xl">
+            Klein werk, groot vertrouwen.
+          </h2>
+        </div>
+
+        <div class="mt-12 grid gap-5 md:grid-cols-3">
+          <figure class="reveal rounded-2xl bg-paper/5 p-6 ring-1 ring-paper/10">
+            <div class="flex text-clay">
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+            </div>
+            <blockquote class="mt-4 text-paper/85 leading-relaxed">"Wim heeft onze haag gedaan en meteen ook een lekkende kraan hersteld. Stipt, vriendelijk en alles proper achtergelaten."</blockquote>
+            <figcaption class="mt-4 text-sm font-600 text-paper">Marleen D. <span class="font-400 text-paper/50">· Tessenderlo</span></figcaption>
+          </figure>
+
+          <figure class="reveal rounded-2xl bg-paper/5 p-6 ring-1 ring-paper/10">
+            <div class="flex text-clay">
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+            </div>
+            <blockquote class="mt-4 text-paper/85 leading-relaxed">"Eindelijk iemand die terugbelt én komt opdagen. Kast gemonteerd en tv opgehangen op één avond. Top service."</blockquote>
+            <figcaption class="mt-4 text-sm font-600 text-paper">Kevin V. <span class="font-400 text-paper/50">· Ham</span></figcaption>
+          </figure>
+
+          <figure class="reveal rounded-2xl bg-paper/5 p-6 ring-1 ring-paper/10">
+            <div class="flex text-clay">
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+              <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 15.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"/></svg>
+            </div>
+            <blockquote class="mt-4 text-paper/85 leading-relaxed">"Ons terras zag groen, nu blinkt het weer. Eerlijke prijs afgesproken op voorhand, geen gedoe achteraf."</blockquote>
+            <figcaption class="mt-4 text-sm font-600 text-paper">Annelies P. <span class="font-400 text-paper/50">· Kwaadmechelen</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="scroll-mt-20">
+      <div class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+        <div class="grid gap-12 lg:grid-cols-2">
+          <!-- left: info -->
+          <div class="reveal">
+            <span class="text-sm font-600 uppercase tracking-wider text-clay">Contact</span>
+            <h2 class="mt-3 font-display text-3xl font-600 leading-tight tracking-tight md:text-4xl">
+              Een klus in gedachten? Laat het weten.
+            </h2>
+            <p class="mt-4 max-w-md leading-relaxed text-muted">
+              Vul het formulier in of bel gerust. U krijgt binnen de 24 uur een antwoord met
+              een vrijblijvende prijsinschatting.
+            </p>
+
+            <div class="mt-8 space-y-4">
+              <a href="tel:+32470123456" class="flex items-center gap-4 rounded-2xl border border-ink/10 bg-paper p-4 shadow-soft transition-colors hover:bg-cream">
+                <span class="grid h-11 w-11 place-items-center rounded-xl bg-clay/10 text-clay">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div>
+                  <p class="text-xs text-muted">Bellen</p>
+                  <p class="font-600">0470 12 34 56</p>
+                </div>
+              </a>
+
+              <a href="mailto:info@klusentuinwim.be" class="flex items-center gap-4 rounded-2xl border border-ink/10 bg-paper p-4 shadow-soft transition-colors hover:bg-cream">
+                <span class="grid h-11 w-11 place-items-center rounded-xl bg-leaf/10 text-leaf-dark">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                </span>
+                <div>
+                  <p class="text-xs text-muted">Mailen</p>
+                  <p class="font-600">info@klusentuinwim.be</p>
+                </div>
+              </a>
+
+              <div class="flex items-center gap-4 rounded-2xl border border-ink/10 bg-paper p-4 shadow-soft">
+                <span class="grid h-11 w-11 place-items-center rounded-xl bg-ink/5 text-ink">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-3 8-7 8-12a8 8 0 1 0-16 0c0 5 4 9 8 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                </span>
+                <div>
+                  <p class="text-xs text-muted">Werkgebied</p>
+                  <p class="font-600">Tessenderlo-Ham &amp; omstreken</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 rounded-2xl border border-ink/10 bg-cream/60 p-4 text-sm text-muted">
+              <p class="font-600 text-ink">Bereikbaarheid</p>
+              <p class="mt-1">Ma–vr na 17u · za 9u–18u · zo op afspraak</p>
+              <p class="mt-2 text-xs">BTW BE 0123.456.789 — zelfstandige in bijberoep</p>
+            </div>
+          </div>
+
+          <!-- right: form -->
+          <div class="reveal">
+            <div class="rounded-3xl border border-ink/10 bg-paper p-6 shadow-lift sm:p-8">
+              <!-- Netlify Forms: data-netlify + hidden form-name + honeypot -->
+              <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/bedankt.html" class="space-y-4">
+                <input type="hidden" name="form-name" value="contact" />
+                <p class="hidden">
+                  <label>Niet invullen a.u.b.: <input name="bot-field" /></label>
+                </p>
+
+                <div class="grid gap-4 sm:grid-cols-2">
+                  <div>
+                    <label for="naam" class="mb-1.5 block text-sm font-600">Naam</label>
+                    <input id="naam" name="naam" type="text" required autocomplete="name"
+                      class="w-full rounded-xl border border-ink/15 bg-paper px-4 py-3 text-sm outline-none transition focus:border-clay focus:ring-2 focus:ring-clay/20" placeholder="Uw naam" />
+                  </div>
+                  <div>
+                    <label for="telefoon" class="mb-1.5 block text-sm font-600">Telefoon</label>
+                    <input id="telefoon" name="telefoon" type="tel" autocomplete="tel"
+                      class="w-full rounded-xl border border-ink/15 bg-paper px-4 py-3 text-sm outline-none transition focus:border-clay focus:ring-2 focus:ring-clay/20" placeholder="0470 ..." />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="email" class="mb-1.5 block text-sm font-600">E-mail</label>
+                  <input id="email" name="email" type="email" required autocomplete="email"
+                    class="w-full rounded-xl border border-ink/15 bg-paper px-4 py-3 text-sm outline-none transition focus:border-clay focus:ring-2 focus:ring-clay/20" placeholder="u@voorbeeld.be" />
+                </div>
+
+                <div>
+                  <label for="dienst" class="mb-1.5 block text-sm font-600">Wat mag ik voor u doen?</label>
+                  <select id="dienst" name="dienst"
+                    class="w-full rounded-xl border border-ink/15 bg-paper px-4 py-3 text-sm outline-none transition focus:border-clay focus:ring-2 focus:ring-clay/20">
+                    <option>Tuinonderhoud</option>
+                    <option>Hagen &amp; snoeien</option>
+                    <option>Kleine herstellingen</option>
+                    <option>Schilderwerk</option>
+                    <option>Montage &amp; meubels</option>
+                    <option>Drukreinigen &amp; opruim</option>
+                    <option>Iets anders</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="bericht" class="mb-1.5 block text-sm font-600">Uw bericht</label>
+                  <textarea id="bericht" name="bericht" rows="4" required
+                    class="w-full rounded-xl border border-ink/15 bg-paper px-4 py-3 text-sm outline-none transition focus:border-clay focus:ring-2 focus:ring-clay/20" placeholder="Vertel kort wat er moet gebeuren..."></textarea>
+                </div>
+
+                <button type="submit"
+                  class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-clay px-6 py-3.5 font-600 text-paper shadow-lift transition-transform hover:-translate-y-0.5">
+                  Verstuur aanvraag
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+                <p class="text-center text-xs text-muted">Vrijblijvend · u krijgt binnen 24u antwoord</p>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- google maps -->
+        <div class="reveal mt-12 overflow-hidden rounded-3xl border border-ink/10 shadow-soft">
+          <iframe
+            title="Werkgebied Tessenderlo-Ham op Google Maps"
+            src="https://www.google.com/maps?q=Tessenderlo-Ham,Belgi%C3%AB&z=12&output=embed"
+            width="100%" height="380" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="border-t border-ink/10 bg-cream/60">
+    <div class="mx-auto max-w-6xl px-5 py-12">
+      <div class="flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
+        <div>
+          <a href="#top" class="flex items-center gap-2.5">
+            <span class="grid h-9 w-9 place-items-center rounded-xl bg-clay text-paper">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </span>
+            <span class="font-display text-lg font-600">Klus &amp; Tuin Wim</span>
+          </a>
+          <p class="mt-3 max-w-xs text-sm text-muted">Uw zelfstandige klusjes- en tuindienst in bijberoep voor Tessenderlo-Ham en omstreken.</p>
+        </div>
+
+        <nav class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-500 text-muted">
+          <a href="#over" class="hover:text-ink">Over</a>
+          <a href="#diensten" class="hover:text-ink">Diensten</a>
+          <a href="#werkwijze" class="hover:text-ink">Werkwijze</a>
+          <a href="#reviews" class="hover:text-ink">Reviews</a>
+          <a href="#contact" class="hover:text-ink">Contact</a>
+        </nav>
+      </div>
+
+      <div class="mt-10 flex flex-col items-start justify-between gap-3 border-t border-ink/10 pt-6 text-xs text-muted sm:flex-row sm:items-center">
+        <p>© <span id="jaar"></span> Klus &amp; Tuin Wim — BTW BE 0123.456.789 · Tessenderlo-Ham</p>
+        <p>Fictief bedrijf · demonstratiesite</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // mobile menu
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    const icon = document.getElementById('menuIcon');
+    const openSvg = '<line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/>';
+    const closeSvg = '<line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/>';
+    btn.addEventListener('click', () => {
+      const open = menu.classList.toggle('hidden') === false;
+      btn.setAttribute('aria-expanded', String(open));
+      icon.innerHTML = open ? closeSvg : openSvg;
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      menu.classList.add('hidden');
+      btn.setAttribute('aria-expanded', 'false');
+      icon.innerHTML = openSvg;
+    }));
+
+    // reveal on scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // year
+    document.getElementById('jaar').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
