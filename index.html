@@ -609,5 +609,9 @@
     // year
     document.getElementById('jaar').textContent = new Date().getFullYear();
   </script>
+<script>
+  // Onzichtbare bezoekersteller
+  fetch('https://wk2026-belgie.netlify.app/.netlify/functions/bezoekers?site=klus&tel=1').catch(function(){});
+</script>
 </body>
 </html>
